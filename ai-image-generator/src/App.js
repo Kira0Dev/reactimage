@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import ImageGeneratorForm from './components/ImageGeneratorForm';
 import Loader from './components/Loader';
 import ImageDisplay from './components/ImageDisplay';
-import logo from './logo.svg';
+//import logo from './logo.svg';
 import './App.css';
 import OpenAI from 'openai';
 const apiKey = process.env.REACT_APP_AZURE_OPENAI_API_KEY;
